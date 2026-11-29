@@ -41,14 +41,14 @@ The QR Code and Barcode Scanner is a mobile application developed using MIT App 
 - QR-based website access
 - Quick data retrieval
 
-🚀 Future Improvements
+. Future Improvements
 
 - Add scan history.
 - Support saving scanned results.
 - Add options to copy and share scanned information.
 - Improve the user interface.
 
-👩‍💻 Project Information
+. Project Information
 
 Project Name: QR Code and Barcode Scanner App
 Platform: MIT App Inventor
